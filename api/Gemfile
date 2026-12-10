@@ -45,7 +45,7 @@ group :development, :test do
 end
 
 # Validação do ID token do Google (JWT assinado, chaves via JWKS)
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
 # CORS para o frontend (web/) em outra origem
 gem "rack-cors", "~> 3.0"
 
